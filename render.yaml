@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: core-ai-cost-guard
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TELEMETRY_API_KEY
+        value: core-ai-demo-key-2026

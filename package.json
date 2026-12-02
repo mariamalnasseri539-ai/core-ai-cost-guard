@@ -22,5 +22,8 @@
     "sheraa",
     "arabic-rtl"
   ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
   "license": "MIT"
 }
