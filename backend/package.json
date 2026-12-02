@@ -1,0 +1,15 @@
+{
+  "name": "core-ai-cost-guard-backend",
+  "version": "1.0.0",
+  "description": "Backend API & AI Decision Engine for C.O.R.E. AI — حارس التكاليف الذكي",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --no-warnings --watch src/server.js",
+    "start": "node --no-warnings src/server.js",
+    "test": "node --no-warnings --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

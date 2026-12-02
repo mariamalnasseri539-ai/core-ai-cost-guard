@@ -1,0 +1,26 @@
+{
+  "name": "core-ai-cost-guard",
+  "version": "1.0.0",
+  "description": "C.O.R.E. AI — حارس التكاليف الذكي | Full-Stack Smart Enterprise Utility Cost & Waste Management Platform",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "node --no-warnings --watch backend/src/server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "node scripts/dev.js",
+    "build": "npm --prefix frontend run build",
+    "start": "node --no-warnings backend/src/server.js",
+    "test": "node --no-warnings --test backend/tests/*.test.js"
+  },
+  "keywords": [
+    "core-ai",
+    "smart-cost-guard",
+    "sustainability",
+    "iot",
+    "energy-management",
+    "water-management",
+    "sheraa",
+    "arabic-rtl"
+  ],
+  "license": "MIT"
+}

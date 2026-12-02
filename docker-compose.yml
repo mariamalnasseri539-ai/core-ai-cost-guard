@@ -1,0 +1,24 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+      - NODE_ENV=production
+      - DB_PATH=/app/data/core-ai.sqlite
+      - TELEMETRY_API_KEY=${TELEMETRY_API_KEY:-core-ai-demo-key-2026}
+    volumes:
+      - core_ai_data:/app/data
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  core_ai_data:
